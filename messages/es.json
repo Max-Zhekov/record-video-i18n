@@ -1,0 +1,26 @@
+{
+  "VideoRecorder": {
+    "title": "Grabación de video",
+    "description": "Antes de grabar, lee las condiciones de uso de la plataforma.",
+    "termsTitle": "Condiciones de uso",
+    "termsText": "Al iniciar la grabación, confirmas que aceptas las condiciones de uso de la plataforma y das tu consentimiento para enviar el video grabado al servidor.",
+    "agree": "Acepto las condiciones de uso",
+    "start": "Iniciar grabación",
+    "stop": "Detener",
+    "continue": "Continuar",
+    "finish": "Finalizar grabación",
+    "send": "Enviar",
+    "rewrite": "Grabar de nuevo",
+    "previewTitle": "Video grabado",
+    "liveTitle": "Cámara",
+    "statusIdle": "Listo para grabar",
+    "statusRecording": "Grabación en curso",
+    "statusPaused": "La grabación está pausada. Puedes continuar o finalizar.",
+    "statusFinished": "La grabación ha finalizado. Puedes enviarla o grabar de nuevo.",
+    "statusUploading": "Enviando video...",
+    "statusUploaded": "Video enviado correctamente",
+    "errorPermission": "No se pudo acceder a la cámara o al micrófono.",
+    "errorUnsupported": "Tu navegador no admite la grabación de video.",
+    "errorUpload": "No se pudo enviar el video al servidor."
+  }
+}

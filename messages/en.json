@@ -1,7 +1,26 @@
 {
-  "HomePage": {
-    "title": "Welcome",
-    "description": "This is the English version",
-    "button": "Get started"
+  "VideoRecorder": {
+    "title": "Video recording",
+    "description": "Before recording, please read the platform terms of use.",
+    "termsTitle": "Terms of use",
+    "termsText": "By starting the recording, you confirm that you agree to the platform terms of use and consent to sending the recorded video to the server.",
+    "agree": "I agree to the terms of use",
+    "start": "Start recording",
+    "stop": "Stop",
+    "continue": "Continue",
+    "finish": "Finish recording",
+    "send": "Send",
+    "rewrite": "Record again",
+    "previewTitle": "Recorded video",
+    "liveTitle": "Camera",
+    "statusIdle": "Ready to record",
+    "statusRecording": "Recording in progress",
+    "statusPaused": "Recording is paused. You can continue or finish.",
+    "statusFinished": "Recording is finished. You can send or record again.",
+    "statusUploading": "Uploading video...",
+    "statusUploaded": "Video uploaded successfully",
+    "errorPermission": "Could not access camera or microphone.",
+    "errorUnsupported": "Your browser does not support video recording.",
+    "errorUpload": "Could not upload the video to the server."
   }
 }
